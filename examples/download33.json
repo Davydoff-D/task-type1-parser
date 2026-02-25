@@ -1,0 +1,170 @@
+{
+  "task_type": 1,
+  "source_image": "download33.png",
+  "table": {
+    "row_labels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "col_labels": [
+      "П1",
+      "П2",
+      "П3",
+      "П4",
+      "П5",
+      "П6"
+    ],
+    "cells": [
+      {
+        "row": 1,
+        "col": "П1",
+        "value": "*"
+      },
+      {
+        "row": 1,
+        "col": "П2",
+        "value": 14
+      },
+      {
+        "row": 1,
+        "col": "П4",
+        "value": 16
+      },
+      {
+        "row": 1,
+        "col": "П5",
+        "value": 10
+      },
+      {
+        "row": 2,
+        "col": "П1",
+        "value": 14
+      },
+      {
+        "row": 2,
+        "col": "П2",
+        "value": "*"
+      },
+      {
+        "row": 2,
+        "col": "П3",
+        "value": 9
+      },
+      {
+        "row": 2,
+        "col": "П6",
+        "value": 12
+      },
+      {
+        "row": 3,
+        "col": "П2",
+        "value": 9
+      },
+      {
+        "row": 3,
+        "col": "П3",
+        "value": "*"
+      },
+      {
+        "row": 3,
+        "col": "П5",
+        "value": 13
+      },
+      {
+        "row": 4,
+        "col": "П1",
+        "value": 16
+      },
+      {
+        "row": 4,
+        "col": "П4",
+        "value": "*"
+      },
+      {
+        "row": 4,
+        "col": "П5",
+        "value": 8
+      },
+      {
+        "row": 5,
+        "col": "П1",
+        "value": 10
+      },
+      {
+        "row": 5,
+        "col": "П3",
+        "value": 13
+      },
+      {
+        "row": 5,
+        "col": "П4",
+        "value": 8
+      },
+      {
+        "row": 5,
+        "col": "П5",
+        "value": "*"
+      },
+      {
+        "row": 6,
+        "col": "П2",
+        "value": 12
+      }
+    ],
+    "is_symmetric_hint": false
+  },
+  "graph": {
+    "vertices": [
+      "А",
+      "Б",
+      "В",
+      "Г",
+      "Д",
+      "Е"
+    ],
+    "edges": [
+      [
+        "А",
+        "Б"
+      ],
+      [
+        "А",
+        "Д"
+      ],
+      [
+        "Б",
+        "В"
+      ],
+      [
+        "Б",
+        "Г"
+      ],
+      [
+        "В",
+        "Д"
+      ],
+      [
+        "В",
+        "Е"
+      ],
+      [
+        "Д",
+        "Е"
+      ]
+    ]
+  },
+  "meta": {
+    "confidence": {
+      "table_ocr": 0.969,
+      "graph_ocr": 1.0,
+      "line_detection": 0.583
+    },
+    "warnings": [
+      "Table cross-reference: removed 1 false positive(s)"
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "task_type": 1,
+  "source_image": "download.png",
+  "table": {
+    "row_labels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "col_labels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cells": [
+      {
+        "row": 1,
+        "col": 2,
+        "value": 23
+      },
+      {
+        "row": 1,
+        "col": 6,
+        "value": 24
+      },
+      {
+        "row": 1,
+        "col": 7,
+        "value": 34
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "value": 23
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "value": 18
+      },
+      {
+        "row": 2,
+        "col": 8,
+        "value": 49
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "value": 18
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "value": 13
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "value": 32
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "value": 42
+      },
+      {
+        "row": 4,
+        "col": 8,
+        "value": 15
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "value": 32
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "value": 11
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "value": 24
+      },
+      {
+        "row": 6,
+        "col": 4,
+        "value": 42
+      },
+      {
+        "row": 6,
+        "col": 8,
+        "value": 23
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "value": 34
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "value": 13
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "value": 11
+      },
+      {
+        "row": 8,
+        "col": 2,
+        "value": 49
+      },
+      {
+        "row": 8,
+        "col": 4,
+        "value": 15
+      },
+      {
+        "row": 8,
+        "col": 6,
+        "value": 23
+      }
+    ],
+    "is_symmetric_hint": true
+  },
+  "graph": {
+    "vertices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "edges": [
+      [
+        "A",
+        "G"
+      ],
+      [
+        "A",
+        "H"
+      ],
+      [
+        "B",
+        "D"
+      ],
+      [
+        "B",
+        "F"
+      ],
+      [
+        "B",
+        "G"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "C",
+        "H"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "E",
+        "H"
+      ],
+      [
+        "F",
+        "G"
+      ]
+    ]
+  },
+  "meta": {
+    "confidence": {
+      "table_ocr": 0.893,
+      "graph_ocr": 0.939,
+      "line_detection": 0.688
+    },
+    "warnings": []
+  }
+}
